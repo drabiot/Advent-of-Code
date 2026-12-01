@@ -28,7 +28,7 @@ long long	sort(std::map<int, int>& M) {
 	return (sorted_list[0].first * sorted_list[1].first * sorted_list[2].first);
 }
 
-int main(void) {
+int	main(void) {
 	str filename = "input.txt";
 	std::ifstream inputFile(filename);
 
