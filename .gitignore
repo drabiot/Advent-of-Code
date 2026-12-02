@@ -1,1 +1,5 @@
 .vscode
+*/*/*/*.exe
+*/*/*.exe
+*/*.exe
+*.exe
