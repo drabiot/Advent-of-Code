@@ -45,12 +45,12 @@ int	main(void) {
 							forest[i + k - l][j + k + l] == '#' &&
 							forest[i - l][j + k] == '#') {
 							++result;
+						}
 					}
 				}
 			}
 		}
 	}
-}
 	
 	PRINT GREEN "The map contains " AND result AND " squares." CENDL;
 
