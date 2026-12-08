@@ -36,8 +36,7 @@ WHITE		=	\033[0;97m
 
 #========== SOURCES ===========#
 
-SRCS 		=	main.cpp \
-				barcode.cpp
+SRCS 		=	barcode.cpp
 
 OBJS		=	$(SRCS:.cpp=.o)
 

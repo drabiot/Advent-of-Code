@@ -36,8 +36,7 @@ WHITE		=	\033[0;97m
 
 #========== SOURCES ===========#
 
-SRCS 		=	main.cpp \
-				button.cpp
+SRCS 		=	button.cpp
 
 OBJS		=	$(SRCS:.cpp=.o)
 
