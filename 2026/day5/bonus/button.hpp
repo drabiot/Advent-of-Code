@@ -6,12 +6,12 @@
 /*   By: tchartie <tchartie@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 19:41:08 by tchartie          #+#    #+#             */
-/*   Updated: 2026/12/05 19:41:08 by tchartie         ###   ########.fr       */
+/*   Updated: 2026/12/08 14:15:50 by tchartie         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef BUTTON8HPP
-#define BUTTON8HPP
+#ifndef BUTTON_HPP
+#define BUTTON_HPP
 
 # include <string>
 # include <iostream>
@@ -47,4 +47,4 @@ typedef std::string str;
 typedef long long ll;
 
 
-#endif // BUTTON8HPP
+#endif // BUTTON_HPP
